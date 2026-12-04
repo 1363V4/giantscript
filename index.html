@@ -47,12 +47,12 @@ border:1px solid hsl(var(--h) 80% 65% /.35);transition:.25s;animation:pop .4s bo
 </head>
 <body>
 <main>
-  <header><h1>Letters → Chords</h1><p class="sub">Type anything. Every letter is a note, a mode, or a degree.</p></header>
+  <header><h1>Giantscript</h1><p class="sub">Every letter is a note, a mode, or a degree.</p></header>
 
   <section class="panel">
     <textarea id="text" spellcheck="false" autofocus></textarea>
     <div class="bar">
-      <div class="seg" id="lang"><button data-l="english" class="on">English</button><button data-l="french">Français</button></div>
+      <div class="seg" id="lang"><button data-l="french">Français</button><button data-l="english" class="on">English</button></div>
       <label>tempo <input type="range" id="tempo" min="0.4" max="1.6" step="0.1" value="1"></label>
       <button class="play" id="play">▶ Play</button>
     </div>
@@ -70,12 +70,12 @@ border:1px solid hsl(var(--h) 80% 65% /.35);transition:.25s;animation:pop .4s bo
 // Same big dict as chords.py. Keep in sync.
 const LANGUAGES = {
   english: {
-    demo: "To be, or not to be, that is the question",
+    demo: "highfrequencytrading",
     notes: {c:"C",u:"C#",d:"D",p:"D#",l:"E",f:"F",h:"F#",g:"G",w:"G#",r:"A",y:"A#",m:"B"},
     modes: {t:"ionian",o:"aeolian",b:"mixolydian",k:"dorian",j:"lydian",q:"phrygian",x:"locrian"},
     degrees: {e:1,a:5,i:4,n:6,s:2,v:3,z:7}},
   french: {
-    demo: "Au clair de la lune, mon ami Pierrot",
+    demo: "legires",
     notes: {c:"C",u:"C#",d:"D",q:"D#",o:"E",f:"F",l:"F#",g:"G",b:"G#",m:"A",v:"A#",p:"B"},
     modes: {t:"ionian",r:"aeolian",h:"mixolydian",j:"dorian",w:"lydian",k:"phrygian",x:"locrian"},
     degrees: {e:1,a:5,s:4,i:6,n:2,y:3,z:7}}
