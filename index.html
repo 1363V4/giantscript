@@ -169,7 +169,7 @@ $("lang").onclick = e => {
   const wasDemo = $("text").value === LANGUAGES[language].demo;
   language = e.target.dataset.l;
   document.querySelectorAll("#lang button").forEach(b => b.classList.toggle("on", b === e.target));
-  document.documentElement.lang = language === "french" ? "fr" : "en";
+  // document.documentElement.lang = language === "french" ? "fr" : "en";
   if (wasDemo) $("text").value = LANGUAGES[language].demo;
   render();
 };
